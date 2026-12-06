@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+sqlalchemy
+psycopg2-binary
+kafka-python
+boto3
+

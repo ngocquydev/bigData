@@ -1,0 +1,18 @@
+# Large binary JARs (chạy .\jars\download_jars.ps1 để tải lại từ Maven Central)
+jars/*.jar
+
+# Dữ liệu thô Inside Airbnb & dữ liệu runtime Data Lake
+raw_local/
+minio_data/
+
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Temporary / OS / Word lock files
+~$*.docx
+*.tmp
+.DS_Store
+Thumbs.db
