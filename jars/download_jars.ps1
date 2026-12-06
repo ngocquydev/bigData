@@ -1,4 +1,4 @@
-﻿# Tải đầy đủ 7 file JAR cho Apache Spark 3.5.1 (S3A, PostgreSQL, Kafka) vào thư mục jars/
+# Tải đầy đủ 7 file JAR cho Apache Spark 3.5.1 (S3A, PostgreSQL, Kafka) vào thư mục jars/
 $ErrorActionPreference = "Stop"
 $dir = $PSScriptRoot
 $m = "https://repo1.maven.org/maven2"
@@ -23,3 +23,4 @@ foreach ($name in $jars.Keys) {
     Invoke-WebRequest -Uri $jars[$name] -OutFile $out
 }
 Write-Host "Hoan tat tai 7 file JAR!" -ForegroundColor Green
+
